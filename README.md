@@ -1,43 +1,59 @@
-# 📊 Finance Analysis Dashboard
+<div align="center">
 
-Welcome to the repository for my **Finance Analysis Dashboard**! This project transforms complex global sales data into actionable financial insights, focusing on revenue trends, regional performance, and product profitability.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:01080e,40:0d1b2a,70:4682b4,100:01080e&height=220&section=header&text=Finance%20Analysis%20Dashboard&fontSize=45&fontColor=ffffff&fontAlignY=35&desc=%F0%9F%92%B0%20Global%20Retail%20Revenue%20%E2%80%A2%20Profitability%20%E2%80%A2%20Regional%20KPIs&descSize=18&descAlignY=60&descColor=a9d6e5&animation=fadeIn" />
 
-[Live Dashboard Link (if applicable)](https://your-link-here.com)
+![GitHub Repo Size](https://img.shields.io/github/repo-size/mayurlokmanwar-analyst/Finance-Analysis-Dashboard?color=4682b4&style=for-the-badge)
+![GitHub Last Commit](https://img.shields.io/github/last-commit/mayurlokmanwar-analyst/Finance-Analysis-Dashboard?color=a9d6e5&style=for-the-badge)
+<br/>
 
----
+[🚀 View Live Dashboard (if applicable)](https://your-link-here.com)
 
-## 🚀 Project Overview
-This project involves a comprehensive end-to-end data analysis of a global retail dataset. By processing raw financial records, I developed an interactive dashboard that allows stakeholders to monitor KPIs across different territories (Asia, U.S.A., U.K.) and product categories.
-
-### Key Insights & Features:
-- **Revenue Tracking:** Visualizing total revenue ($) trends across years (2019-2020) and quarters.
-- **Regional Performance:** Deep-dive analysis into market performance across Hong Kong, Wales, Ohio, and more.
-- **Product Analysis:** Comparing sales volume and profitability for Smartphones, Laptops, Tablets, and Accessories.
-- **Sales Rep Leaderboard:** Tracking individual performance and rank levels (A1 to D4) within various store branches.
+</div>
 
 ---
 
-## 🛠️ Built With
-![Power BI](https://img.shields.io/badge/Power_BI-%23F2C811.svg?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-%23232F3E.svg?style=for-the-badge&logo=data-analysis&logoColor=white)
+## 📖 Executive Summary
+This project delivers an end-to-end **Business Intelligence** solution for global retail operations. By transforming raw financial records into a structured data model, this dashboard enables stakeholders to identify high-growth regions and optimize product inventory based on historical profitability trends.
+
+### 🎯 Core Business Objectives:
+* **Trend Identification:** Analyzing Year-over-Year (YoY) revenue growth between 2019 and 2020.
+* **Operational Efficiency:** Ranking Sales Representatives (Levels A1-D4) to identify top performers and coaching opportunities.
+* **Market Penetration:** Mapping regional performance across major hubs like Hong Kong, Wales, and Ohio.
 
 ---
 
-## 📸 Dashboard Preview
-*The dashboard provides a high-level summary of revenue and a granular look at sales representative efficiency.*
+## 💻 Tech Stack & Analytics Tools
 
-<img src="Finance Analysis Dashboard.png" alt="Finance Dashboard Preview" width="800">
+<div align="center">
+
+| **Stage** | **Tools Used** | **Role in Project** |
+| :--- | :--- | :--- |
+| **Data Sourcing** | ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) | Raw dataset storage and initial data cleaning. |
+| **Data Modeling** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) | Star schema development and relationship mapping. |
+| **Advanced Logic** | ![DAX](https://img.shields.io/badge/DAX-4682b4?style=flat-square&logo=data-analysis&logoColor=white) | Complex measures for Time Intelligence and Ranking. |
+
+</div>
 
 ---
 
-## 📁 Project Structure
+## 📊 Dashboard Architecture
+*Below is a visual representation of the final report interface.*
+
+<div align="center">
+  <img src="Finance Analysis Dashboard.png" alt="Finance Dashboard Preview" width="900" style="border-radius: 10px; border: 2px solid #1b263b;">
+</div>
+
+### 🔍 Deep Dive Features:
+1.  **Revenue Heatmap:** Identifying the highest revenue-generating store branches globally.
+2.  **Product Hierarchy:** Drilling down from Category (Laptops) to specific units to see net margin.
+3.  **Dynamic Filters:** Slicers for Quarter, Year, and Territory to provide on-the-fly reporting.
+
+---
+
+## 📁 Repository Structure
 ```text
 Finance-Analysis-Dashboard/
-├── Data/
-│   └── DataSet.xlsx             # Raw sales and financial data
-├── Dashboard/
-│   └── Finance Analysis.pbix    # Power BI Desktop file with data model & visuals
-├── Images/
-│   └── Dashboard_Preview.png    # Screenshot of the final report
-└── README.md                    # Project documentation
+├── 📂 Data/                 # Raw .xlsx files with sales records
+├── 📂 Dashboard/            # .pbix file (Power BI Desktop)
+├── 📂 Images/               # Report screenshots and assets
+└── 📄 README.md             # Technical documentation
